@@ -2,7 +2,7 @@
 
 <!-- Cosmic Nebula Header Banner -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E1B4B,80:312E81,100:0C4A6E&height=210&section=header&text=Jacopo%20Ferrante&fontSize=46&fontColor=E6EDF3&fontAlignY=38&desc=Computer%20Science%20%26%20Engineering%20M.Sc.%20%7C%20AI%2C%20Big%20Data%20%26%20Software%20Systems&descSize=16&descAlignY=58&descColor=38BDF8&animation=fadeIn"
+  src="./assets/header-cosmos.svg"
   alt="Jacopo Ferrante — Cosmic Header Banner"
   width="100%"
 />
@@ -17,7 +17,7 @@
 
 <br />
 
-I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Milano** (B.Sc. in Computer Engineering at **University of Naples Federico II**, `101/110`), specializing in **Artificial Intelligence, Deep Learning, and Big Data**. My work spans **LLM-assisted software engineering**, **autonomous decision agents**, and **full-stack analytics** — shaped by international academic experiences across **Canada, Denmark (DTU), and Lithuania (KTU)**, and driven by a lifelong fascination with space, galaxies, and planetary systems.
+I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Milano** (B.Sc. in Computer Engineering at **University of Naples Federico II**), specializing in **Artificial Intelligence, Deep Learning, and Big Data**. My work spans **LLM-assisted software engineering**, **autonomous decision agents**, and **full-stack analytics** — shaped by international academic experiences across **Canada, Denmark (DTU), and Lithuania (KTU)**, and driven by a lifelong fascination with space, galaxies, and planetary systems.
 
 <br />
 
@@ -48,65 +48,49 @@ I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Mil
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Autonomous Dynamic Pricing &amp; Bidding Agents</h3>
-      <p align="center">
-        <a href="https://github.com/Jakoman90/pmds-pricing-hackathon">
-          <img src="https://raw.githubusercontent.com/Jakoman90/pmds-pricing-hackathon/main/docs/images/submitted_default_dashboard_overview.png" alt="Autonomous Dynamic Pricing Benchmark Overview" width="100%" />
-        </a>
+      <p>
+        <strong><a href="https://github.com/Jakoman90/pmds-pricing-hackathon">pmds-pricing-hackathon</a></strong> — Autonomous Dynamic Pricing &amp; Bidding Agents
       </p>
       <p>
-        Built autonomous bidding and dynamic retail pricing agents (<code>444_agent</code>, <code>rotating_forks_agent</code>) for the <strong>AIRIC × PMDS Dynamic Market Exchange</strong> hackathon—optimizing raw material auctions, production planning, and buyer-tier price ladders to win <strong>60/60 matches</strong> against official baselines.
+        Built autonomous bidding and dynamic pricing agents for the AIRIC × PMDS market simulator, optimizing auctions and price ladders to win 60/60 baseline matches.
       </p>
       <p>
-        <strong>Stack:</strong> <code>Python</code> · <code>NumPy</code> · <code>Pygame</code> · <code>Matplotlib</code> · <code>uv</code> · <code>Docker</code><br />
-        <strong>Repo:</strong> <a href="https://github.com/Jakoman90/pmds-pricing-hackathon">Jakoman90/pmds-pricing-hackathon</a>
+        <code>Python</code> <code>NumPy</code> <code>Pygame</code> <code>Matplotlib</code> <code>uv</code> <code>Docker</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Sentiment &amp; Market Intelligence Dashboard</h3>
-      <p align="center">
-        <a href="https://github.com/pepo-4/MilanoFinanza">
-          <img src="https://raw.githubusercontent.com/pepo-4/MilanoFinanza/main/docs/dashboard-overview.png" alt="Sentiment and Market Intelligence Dashboard Overview" width="100%" />
-        </a>
+      <p>
+        <strong><a href="https://github.com/pepo-4/MilanoFinanza">MilanoFinanza</a></strong> — Sentiment &amp; Market Intelligence Dashboard
       </p>
       <p>
-        Developed at the <strong>Headline.AI Hackathon</strong> (Google Cloud × Milano Finanza × Softlab, Google Arena Milan) to synchronize equity price action with news sentiment on a unified weekly timeline, computing 0–100 Fear &amp; Greed indices and 13-week rolling divergence signals.
+        Developed at Headline.AI (Google Arena Milan) to align equity price action with news sentiment, computing 0–100 Fear &amp; Greed indices and 13-week divergence signals.
       </p>
       <p>
-        <strong>Stack:</strong> <code>React</code> · <code>Vite</code> · <code>Lightweight Charts</code> · <code>Plotly</code> · <code>Python</code> · <code>BigQuery</code> · <code>Pandas</code><br />
-        <strong>Repo:</strong> <a href="https://github.com/pepo-4/MilanoFinanza">pepo-4/MilanoFinanza</a>
+        <code>React</code> <code>Vite</code> <code>Lightweight Charts</code> <code>Plotly</code> <code>Python</code> <code>BigQuery</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">Ascii Flowers — 3D WebGL-to-ASCII Generator</h3>
-      <p align="center">
-        <a href="https://github.com/Jakoman90/Ascii_Flowers">
-          <img src="./assets/preview-ascii-flowers.svg" alt="Ascii Flowers 3D WebGL-to-ASCII Preview" width="100%" />
-        </a>
+      <p>
+        <strong><a href="https://github.com/Jakoman90/Ascii_Flowers">Ascii_Flowers</a></strong> — 3D WebGL-to-ASCII Generator · <a href="https://ascii-flowers-sigma.vercel.app">Live Demo</a>
       </p>
       <p>
-        Procedurally models 14 botanical species from a deterministic 32-bit LCG seed using collision-free circle-tangent packing and 3D dome curvature, rasterizing interactive WebGL bouquets into real-time colored ASCII art with shareable URL state.
+        Procedurally models 14 botanical species from a 32-bit LCG seed and rasterizes interactive Three.js bouquets into real-time colored ASCII art with shareable URLs.
       </p>
       <p>
-        <strong>Stack:</strong> <code>TypeScript</code> · <code>Three.js</code> · <code>WebGL</code> · <code>Vite</code> · <code>HTML5 Canvas</code><br />
-        <strong>Links:</strong> <a href="https://github.com/Jakoman90/Ascii_Flowers">Repository</a> · <a href="https://ascii-flowers-sigma.vercel.app">Live Demo</a>
+        <code>TypeScript</code> <code>Three.js</code> <code>WebGL</code> <code>Vite</code> <code>HTML5 Canvas</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Digital Library Management System</h3>
-      <p align="center">
-        <a href="https://github.com/Aontast/Biblioteca-Digitale-IdS">
-          <img src="./assets/preview-biblioteca.svg" alt="Digital Library BCED Architecture Preview" width="100%" />
-        </a>
+      <p>
+        <strong><a href="https://github.com/Aontast/Biblioteca-Digitale-IdS">Biblioteca-Digitale-IdS</a></strong> — Digital Library Management System
       </p>
       <p>
-        Multi-role desktop library platform (guest, member, staff, admin) supporting catalog search, online copy reservation, loan tracking, and administrative reporting—engineered with BCED/DAO/DTO architecture and complete Visual Paradigm UML specs.
+        Multi-role desktop platform for catalog search, online copy reservation, loan tracking, and admin reporting, engineered with BCED/DAO/DTO architecture and UML specs.
       </p>
       <p>
-        <strong>Stack:</strong> <code>Java</code> · <code>Swing</code> · <code>MySQL</code> · <code>BCED / DAO / DTO</code> · <code>UML</code><br />
-        <strong>Repo:</strong> <a href="https://github.com/Aontast/Biblioteca-Digitale-IdS">Aontast/Biblioteca-Digitale-IdS</a>
+        <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>BCED / DAO / DTO</code> <code>UML</code>
       </p>
     </td>
   </tr>
@@ -129,7 +113,7 @@ I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Mil
 
 - **M.Sc. in Computer Science & Engineering** — *Politecnico di Milano* *(2026 – Present)*
   Focus on Machine Learning, Artificial Neural Networks & Deep Learning, Big & Unstructured Data Systems, Information Systems, and Motion Planning for Mechanical Systems.
-- **B.Sc. in Computer Engineering (`101/110`)** — *University of Naples Federico II* *(2022 – 2026)*
+- **B.Sc. in Computer Engineering** — *University of Naples Federico II* *(2022 – 2026)*
   Experimental thesis: *"Exploring the Use of Vibe Coding to Support Software Maintenance"* — evaluating LLM efficacy in code generation, optimization, and human-AI collaborative maintenance.
 - **IT Coordinator** — *Board of European Students of Technology (BEST), Local Group Napoli* *(2025 – 2026)*
   Designed, built (React/JavaScript), deployed, and maintained the official association website, hosting infrastructure, DNS configuration, and continuous delivery pipeline.
