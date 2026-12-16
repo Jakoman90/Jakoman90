@@ -2,25 +2,41 @@
   <defs>
     <linearGradient id="bg-cosmos" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="42%" stop-color="#1E1B4B" />
-      <stop offset="76%" stop-color="#312E81" />
+      <stop offset="28%" stop-color="#1E1B4B" />
+      <stop offset="56%" stop-color="#3B0764" />
+      <stop offset="80%" stop-color="#1E3A8A" />
       <stop offset="100%" stop-color="#0C4A6E" />
     </linearGradient>
-    <radialGradient id="glow-violet" cx="25%" cy="35%" r="55%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.32" />
-      <stop offset="60%" stop-color="#312E81" stop-opacity="0.08" />
+    <radialGradient id="glow-magenta" cx="22%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#E879F9" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.16" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-cyan" cx="78%" cy="30%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
-      <stop offset="60%" stop-color="#0C4A6E" stop-opacity="0.08" />
+    <radialGradient id="glow-cyan" cx="80%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#2DD4BF" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-gold-rose" cx="50%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16" />
+      <stop offset="48%" stop-color="#FB7185" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="planet-left" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FDF4FF" />
+      <stop offset="45%" stop-color="#E879F9" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </radialGradient>
+    <radialGradient id="planet-right" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ECFDF5" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0F766E" />
     </radialGradient>
     <linearGradient id="wave-edge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
-      <stop offset="35%" stop-color="#818CF8" stop-opacity="0.75" />
-      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.15" />
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.45" />
+      <stop offset="32%" stop-color="#A855F7" stop-opacity="0.95" />
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.45" />
     </linearGradient>
     <clipPath id="header-wave-clip">
       <path d="M 0 12 Q 0 0 12 0 L 888 0 Q 900 0 900 12 L 900 162 C 740 198 580 142 450 168 C 310 194 155 144 0 172 Z" />
@@ -30,19 +46,19 @@
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
         font-size: 44px;
         font-weight: 700;
-        fill: #E6EDF3;
+        fill: #F8FAFC;
         letter-spacing: 0.5px;
       }
       .subtitle {
         font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace;
         font-size: 14.5px;
         font-weight: 500;
-        fill: #38BDF8;
+        fill: #7DD3FC;
         letter-spacing: 0.6px;
       }
       @keyframes twinkle {
-        0%, 100% { opacity: 0.25; }
-        50% { opacity: 0.95; }
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.98; }
       }
       @keyframes drift {
         0%, 100% { transform: translateY(0px); }
@@ -56,46 +72,62 @@
   </defs>
 
   <g clip-path="url(#header-wave-clip)">
-    <!-- Cosmic Nebula Background -->
+    <!-- Rich James Webb Nebula Background -->
     <rect x="0" y="0" width="900" height="200" fill="url(#bg-cosmos)" />
-    <rect x="0" y="0" width="900" height="200" fill="url(#glow-violet)" />
+    <rect x="0" y="0" width="900" height="200" fill="url(#glow-magenta)" />
     <rect x="0" y="0" width="900" height="200" fill="url(#glow-cyan)" />
+    <rect x="0" y="0" width="900" height="200" fill="url(#glow-gold-rose)" />
 
     <!-- Subtle Orbital Arcs -->
     <g class="arc-drift" fill="none">
-      <ellipse cx="450" cy="230" rx="540" ry="155" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6" />
-      <ellipse cx="450" cy="242" rx="410" ry="128" stroke="#38BDF8" stroke-opacity="0.20" stroke-width="1" />
+      <ellipse cx="450" cy="230" rx="540" ry="155" stroke="#E879F9" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 6" />
+      <ellipse cx="450" cy="242" rx="410" ry="128" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1" />
     </g>
 
-    <!-- Starfield -->
-    <g fill="#E6EDF3">
+    <!-- Multi-tone Starfield (white, cyan, warm gold) -->
+    <g fill="#F8FAFC">
       <circle cx="52" cy="34" r="1.2" class="s1" />
-      <circle cx="114" cy="92" r="0.9" class="s2" />
       <circle cx="168" cy="28" r="1.1" class="s3" />
-      <circle cx="218" cy="128" r="1" class="s1" />
-      <circle cx="276" cy="46" r="0.8" class="s2" />
       <circle cx="348" cy="22" r="1.1" class="s3" />
       <circle cx="564" cy="24" r="1" class="s1" />
-      <circle cx="628" cy="48" r="0.9" class="s2" />
       <circle cx="694" cy="26" r="1.2" class="s3" />
-      <circle cx="744" cy="124" r="1" class="s1" />
-      <circle cx="802" cy="84" r="0.9" class="s2" />
       <circle cx="852" cy="36" r="1.3" class="s3" />
-      <circle cx="96" cy="144" r="0.9" opacity="0.5" />
-      <circle cx="816" cy="138" r="0.9" opacity="0.5" />
+    </g>
+    <g fill="#7DD3FC">
+      <circle cx="114" cy="92" r="1" class="s2" />
+      <circle cx="276" cy="46" r="0.9" class="s2" />
+      <circle cx="628" cy="48" r="1" class="s2" />
+      <circle cx="802" cy="84" r="1" class="s2" />
+      <circle cx="816" cy="138" r="1" opacity="0.65" />
+    </g>
+    <g fill="#FDE68A">
+      <circle cx="218" cy="128" r="1.2" class="s1" />
+      <circle cx="744" cy="124" r="1.2" class="s1" />
+      <circle cx="96" cy="144" r="1" opacity="0.7" />
+      <!-- 4-point star glints -->
+      <path d="M 244 42 L 246 48 L 252 50 L 246 52 L 244 58 L 242 52 L 236 50 L 242 48 Z" class="s2" />
+      <path d="M 664 114 L 665.5 119 L 670.5 120.5 L 665.5 122 L 664 127 L 662.5 122 L 657.5 120.5 L 662.5 119 Z" class="s3" />
     </g>
 
-    <!-- Small Accent Planet + Star -->
-    <circle cx="118" cy="60" r="3" fill="#38BDF8" fill-opacity="0.85" />
-    <circle cx="118" cy="60" r="8" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" />
-    <circle cx="782" cy="56" r="3.5" fill="#818CF8" fill-opacity="0.9" />
-    <ellipse cx="782" cy="56" rx="10" ry="3" transform="rotate(-18 782 56)" fill="none" stroke="#E6EDF3" stroke-opacity="0.45" stroke-width="0.9" />
+    <!-- Left Ringed Magenta-Rose Planet -->
+    <g transform="translate(114, 64)">
+      <ellipse cx="0" cy="0" rx="14" ry="4.5" transform="rotate(-20)" fill="none" stroke="#FDE68A" stroke-opacity="0.7" stroke-width="1.1" />
+      <circle cx="0" cy="0" r="6.5" fill="url(#planet-left)" />
+      <path d="M -13 2.5 A 14 4.5 -20 0 0 13 -2.5" fill="none" stroke="#F9A8D4" stroke-opacity="0.85" stroke-width="1.1" />
+    </g>
+
+    <!-- Right Glowing Cyan-Teal Planet -->
+    <g transform="translate(786, 56)">
+      <circle cx="0" cy="0" r="11" fill="#2DD4BF" fill-opacity="0.16" />
+      <circle cx="0" cy="0" r="5.5" fill="url(#planet-right)" />
+      <circle cx="-11" cy="-6" r="1.5" fill="#FDE68A" />
+    </g>
 
     <!-- Centered Header Typography -->
     <text x="450" y="88" text-anchor="middle" class="title">Jacopo Ferrante</text>
     <text x="450" y="122" text-anchor="middle" class="subtitle">Computer Science &amp; Engineering M.Sc. · AI, Big Data &amp; Software Systems</text>
   </g>
 
-  <!-- Luminous Waving Horizon Border -->
-  <path d="M 0 172 C 155 144 310 194 450 168 C 580 142 740 198 900 162" fill="none" stroke="url(#wave-edge)" stroke-width="1.8" />
+  <!-- Luminous Multi-Tone Wave Horizon Border -->
+  <path d="M 0 172 C 155 144 310 194 450 168 C 580 142 740 198 900 162" fill="none" stroke="url(#wave-edge)" stroke-width="2" />
 </svg>
