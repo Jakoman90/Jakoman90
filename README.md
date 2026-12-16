@@ -8,12 +8,7 @@
 />
 
 <!-- Terminal Telemetry Typing -->
-<a href="https://github.com/Jakoman90">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=M.Sc.+Computer+Science+%26+Engineering+%40+Politecnico+di+Milano;Focus%3A+Artificial+Intelligence%2C+Deep+Learning+%26+Big+Data;Building+LLM+Systems%2C+Autonomous+Agents+%26+Full-Stack+Apps;Space%2C+Galaxies+%26+Planetary+Systems+Enthusiast"
-    alt="Terminal telemetry typing animation"
-  />
-</a>
+<a href="https://github.com/Jakoman90"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=M.Sc.+Computer+Science+%26+Engineering+%40+Politecnico+di+Milano;Focus%3A+Artificial+Intelligence%2C+Deep+Learning+%26+Big+Data;Building+LLM+Systems%2C+Autonomous+Agents+%26+Full-Stack+Apps;Space%2C+Galaxies+%26+Planetary+Systems+Enthusiast" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=0369A1&center=true&vCenter=true&width=760&height=42&lines=M.Sc.+Computer+Science+%26+Engineering+%40+Politecnico+di+Milano;Focus%3A+Artificial+Intelligence%2C+Deep+Learning+%26+Big+Data;Building+LLM+Systems%2C+Autonomous+Agents+%26+Full-Stack+Apps;Space%2C+Galaxies+%26+Planetary+Systems+Enthusiast" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=M.Sc.+Computer+Science+%26+Engineering+%40+Politecnico+di+Milano;Focus%3A+Artificial+Intelligence%2C+Deep+Learning+%26+Big+Data;Building+LLM+Systems%2C+Autonomous+Agents+%26+Full-Stack+Apps;Space%2C+Galaxies+%26+Planetary+Systems+Enthusiast" alt="Terminal telemetry typing animation" /></picture></a>
 
 <br />
 
@@ -21,13 +16,7 @@ I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Mil
 
 <br />
 
-<a href="https://www.linkedin.com/in/jacopo-ferrante">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-</a>
-<a href="mailto:jacopo.ferrante@libero.it">
-  <img src="https://img.shields.io/badge/Email-jacopo.ferrante%40libero.it-161B22?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email" />
-</a>
-<img src="https://img.shields.io/badge/Base-Milan%2C%20Italy-161B22?style=for-the-badge&logo=googlemaps&logoColor=E6EDF3" alt="Milan, Italy" />
+<a href="https://www.linkedin.com/in/jacopo-ferrante"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>&nbsp;<a href="mailto:jacopo.ferrante@libero.it"><img src="https://img.shields.io/badge/Email-jacopo.ferrante%40libero.it-161B22?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email" /></a>&nbsp;<img src="https://img.shields.io/badge/Base-Milan%2C%20Italy-161B22?style=for-the-badge&logo=googlemaps&logoColor=E6EDF3" alt="Milan, Italy" />
 
 <br /><br />
 
@@ -112,40 +101,7 @@ I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Mil
 
 ---
 
-## Activity Telemetry
-
 <div align="center">
-
-<a href="https://github.com/Jakoman90">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Jakoman90&bg_color=0D1117&color=8B949E&line=38BDF8&point=818CF8&area=true&area_color=818CF8&hide_border=true&title_color=E6EDF3&custom_title=Orbital%20Activity%20Telemetry"
-    alt="Jacopo Ferrante Orbital Activity Telemetry Graph"
-    width="100%"
-  />
-</a>
-
-<!--
-Cosmic Contribution Snake (Platane/snk):
-Once you push this repository to GitHub and run the "Generate Cosmic Contribution Snake" workflow
-in the Actions tab (creating the `output` branch), uncomment the <picture> block below:
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Jakoman90/Jakoman90/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Jakoman90/Jakoman90/output/github-snake.svg"
-  />
-  <img
-    alt="Cosmic contribution snake animation"
-    src="https://raw.githubusercontent.com/Jakoman90/Jakoman90/output/github-snake-dark.svg"
-  />
-</picture>
--->
-
-<br />
 
 <img src="./assets/footer-cosmos.svg" alt="Ad astra cosmic horizon footer" width="100%" />
 
