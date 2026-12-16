@@ -1,0 +1,93 @@
+<svg viewBox="0 0 640 360" width="640" height="360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Digital Library Management System Architecture Preview">
+  <defs>
+    <radialGradient id="bib-glow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="bib-clip">
+      <rect x="1" y="1" width="638" height="358" rx="12" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bib-clip)">
+    <rect x="0" y="0" width="640" height="360" fill="#0D1117" />
+    <rect x="0" y="42" width="640" height="318" fill="url(#bib-glow)" />
+
+    <!-- Top Header -->
+    <rect x="0" y="0" width="640" height="42" fill="#161B22" />
+    <line x1="0" y1="42" x2="640" y2="42" stroke="#30363D" stroke-width="1" />
+    <circle cx="22" cy="21" r="4" fill="#818CF8" />
+    <text x="36" y="25" class="mono" font-size="11.5" font-weight="700" fill="#E6EDF3">Biblioteca Digitale · Software Engineering Architecture</text>
+    <text x="618" y="25" text-anchor="end" class="mono" font-size="10.5" fill="#38BDF8">JAVA / MYSQL</text>
+
+    <!-- BCED + DAO/DTO Layered Architecture Diagram -->
+    <!-- Layer 1: Boundary -->
+    <rect x="28" y="76" width="112" height="114" rx="10" fill="#161B22" stroke="#38BDF8" stroke-width="1.3" />
+    <text x="84" y="102" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">BOUNDARY</text>
+    <line x1="42" y1="112" x2="126" y2="112" stroke="#30363D" stroke-width="1" />
+    <text x="84" y="134" text-anchor="middle" class="sans" font-size="11.5" fill="#E6EDF3">Java Swing UI</text>
+    <text x="84" y="153" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Search Panels</text>
+    <text x="84" y="170" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Role Views</text>
+
+    <!-- Arrow 1 -->
+    <line x1="140" y1="133" x2="162" y2="133" stroke="#38BDF8" stroke-width="1.5" />
+    <polygon points="160,128 168,133 160,138" fill="#38BDF8" />
+
+    <!-- Layer 2: Controller -->
+    <rect x="170" y="76" width="116" height="114" rx="10" fill="#161B22" stroke="#818CF8" stroke-width="1.3" />
+    <text x="228" y="102" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#818CF8">CONTROLLER</text>
+    <line x1="184" y1="112" x2="272" y2="112" stroke="#30363D" stroke-width="1" />
+    <text x="228" y="134" text-anchor="middle" class="sans" font-size="11.5" fill="#E6EDF3">Use Cases</text>
+    <text x="228" y="153" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Auth &amp; Loans</text>
+    <text x="228" y="170" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Validation</text>
+
+    <!-- Arrow 2 -->
+    <line x1="286" y1="133" x2="308" y2="133" stroke="#818CF8" stroke-width="1.5" />
+    <polygon points="306,128 314,133 306,138" fill="#818CF8" />
+
+    <!-- Layer 3: Entity & DTO -->
+    <rect x="316" y="76" width="116" height="114" rx="10" fill="#161B22" stroke="#38BDF8" stroke-width="1.3" />
+    <text x="374" y="102" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">ENTITY &amp; DTO</text>
+    <line x1="330" y1="112" x2="418" y2="112" stroke="#30363D" stroke-width="1" />
+    <text x="374" y="134" text-anchor="middle" class="sans" font-size="11.5" fill="#E6EDF3">Domain Model</text>
+    <text x="374" y="153" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Books &amp; Copies</text>
+    <text x="374" y="170" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Users &amp; Loans</text>
+
+    <!-- Arrow 3 -->
+    <line x1="432" y1="133" x2="454" y2="133" stroke="#38BDF8" stroke-width="1.5" />
+    <polygon points="452,128 460,133 452,138" fill="#38BDF8" />
+
+    <!-- Layer 4: DAO + MySQL -->
+    <rect x="462" y="76" width="150" height="114" rx="10" fill="#161B22" stroke="#818CF8" stroke-width="1.3" />
+    <text x="537" y="102" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#818CF8">DAO -&gt; MYSQL</text>
+    <line x1="476" y1="112" x2="598" y2="112" stroke="#30363D" stroke-width="1" />
+    <text x="537" y="134" text-anchor="middle" class="sans" font-size="11.5" fill="#E6EDF3">Persistence</text>
+    <text x="537" y="153" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">JDBC / SQL</text>
+    <text x="537" y="170" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">Relational Schema</text>
+
+    <!-- Lower Feature Cards -->
+    <rect x="28" y="216" width="284" height="58" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="44" y="238" class="mono" font-size="10" font-weight="700" fill="#38BDF8">USER ROLES (RBAC)</text>
+    <text x="44" y="258" class="mono" font-size="11" fill="#E6EDF3">Guest  ·  Member  ·  Staff  ·  Admin</text>
+
+    <rect x="328" y="216" width="284" height="58" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="344" y="238" class="mono" font-size="10" font-weight="700" fill="#818CF8">CORE WORKFLOWS</text>
+    <text x="344" y="258" class="mono" font-size="11" fill="#E6EDF3">Catalog  ·  Reservations  ·  Loans</text>
+
+    <!-- Bottom Strip -->
+    <rect x="28" y="294" width="584" height="42" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <circle cx="46" cy="315" r="3.5" fill="#818CF8" />
+    <text x="60" y="319" class="mono" font-size="11" fill="#E6EDF3">BCED Pattern  ·  Visual Paradigm UML  ·  Federico II Software Engineering</text>
+  </g>
+
+  <rect x="1" y="1" width="638" height="358" rx="12" fill="none" stroke="#30363D" stroke-width="1.2" />
+</svg>
