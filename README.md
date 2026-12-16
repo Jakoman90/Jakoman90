@@ -17,21 +17,16 @@
 
 <br />
 
-I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Milano** (B.Sc. in Computer Engineering at **University of Naples Federico II**), specializing in **Artificial Intelligence, Deep Learning, and Big Data**. My work spans **LLM-assisted software engineering**, **autonomous decision agents**, and **full-stack analytics** — shaped by international academic experiences across **Canada, Denmark (DTU), and Lithuania (KTU)**, and driven by a lifelong fascination with space, galaxies, and planetary systems.
+I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Milano** (B.Sc. in Computer Engineering at **University of Naples Federico II**), specializing in **Artificial Intelligence and Big Data**. My work spans **LLM-assisted software engineering**, **autonomous decision agents**, and **full-stack analytics**, shaped by international academic experiences across **Canada, Denmark (DTU), and Lithuania (KTU)**.
 
 <br />
 
-<!-- Update the LinkedIn URL below if your profile handle differs -->
-<a href="www.linkedin.com/in/jacopo-ferrante">
+<a href="https://www.linkedin.com/in/jacopo-ferrante">
   <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
 </a>
 <a href="mailto:jacopo.ferrante@libero.it">
   <img src="https://img.shields.io/badge/Email-jacopo.ferrante%40libero.it-161B22?style=for-the-badge&logo=gmail&logoColor=818CF8" alt="Email" />
 </a>
-<a href="https://ascii-flowers-sigma.vercel.app">
-  <img src="https://img.shields.io/badge/Live_Showcase-Ascii_Flowers-161B22?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Live Showcase" />
-</a>
-
 <img src="https://img.shields.io/badge/Base-Milan%2C%20Italy-161B22?style=for-the-badge&logo=googlemaps&logoColor=E6EDF3" alt="Milan, Italy" />
 
 <br /><br />
@@ -109,18 +104,11 @@ I am an **M.Sc. Computer Science & Engineering** student at **Politecnico di Mil
 
 ---
 
-## Academic & Leadership Trajectory
+## Highlights
 
-- **M.Sc. in Computer Science & Engineering** — *Politecnico di Milano* *(2026 – Present)*
-  Focus on Machine Learning, Artificial Neural Networks & Deep Learning, Big & Unstructured Data Systems, Information Systems, and Motion Planning for Mechanical Systems.
-- **B.Sc. in Computer Engineering** — *University of Naples Federico II* *(2022 – 2026)*
-  Experimental thesis: *"Exploring the Use of Vibe Coding to Support Software Maintenance"* — evaluating LLM efficacy in code generation, optimization, and human-AI collaborative maintenance.
-- **IT Coordinator** — *Board of European Students of Technology (BEST), Local Group Napoli* *(2025 – 2026)*
-  Designed, built (React/JavaScript), deployed, and maintained the official association website, hosting infrastructure, DNS configuration, and continuous delivery pipeline.
-- **International Background** — *Cambridge English C1*
-  - **DTU Compute (Denmark, 2025):** BEST Course on *Image Recognition & Computer Vision* (CNN training, dataset evaluation & annotation).
-  - **KTU (Lithuania, 2024):** BEST Course on *Robotics & Mechatronics* (mechanical design, control & lab integration).
-  - **British Columbia (Canada):** 6-month high school academic exchange in Creston, BC.
+- **M.Sc. in Computer Science & Engineering** — *Politecnico di Milano*: specializing in Artificial Intelligence, Deep Learning, and Big Data.
+- **B.Sc. Thesis — LLMs & Software Maintenance** (*University of Naples Federico II*): experimental study on *"Vibe Coding"* and the effectiveness of Large Language Models in code optimization and human-AI software maintenance.
+- **IT Coordinator — BEST Local Group Napoli**: designed, built (React/JS), deployed, and maintained the association's production website, hosting, DNS, and continuous delivery pipeline.
 
 ---
 
